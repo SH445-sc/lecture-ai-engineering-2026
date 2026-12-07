@@ -4,8 +4,8 @@
 
 <!-- [tool call] の行は、表示された行をそのまま貼り付けてください。終わらなかった STEP は、空欄のままでかまいません。 -->
 
-- STEP 1 のツールの名前：
-- STEP 2 の [tool call]：
+- STEP 1 のツールの名前：glossary_search_glossary（一覧に表示された名前）
+- STEP 2 の [tool call]：glossary_get_lecture_summary({'lecture': 2})
 - STEP 3 の [tool call]：
 - STEP 4 の [tool call]：
 - 気づき・疑問：
@@ -16,5 +16,5 @@
 
 - 取り組んだレベル：基礎 / 実装 / 発展
 - やったこと：
-- 結果：
+- 結果：第2回では、事前学習とファインチューニングの違い、LoRA、QLoRA、過学習への注意を学ぶと要約されていた
 - 気づき・疑問：
